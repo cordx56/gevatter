@@ -1,6 +1,9 @@
 <div align="center">
   <h1>
-    <img alt="Gevatter" src="docs/assets/gevatter-logo.png" width="512">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/gevatter-logo-dark.svg">
+      <img alt="Gevatter" src="docs/assets/gevatter-logo-light.svg" width="512">
+    </picture>
   </h1>
   <p>
     Diagnoses and fixes lifetime annotations where rustc and Clippy offer no automatic fix
